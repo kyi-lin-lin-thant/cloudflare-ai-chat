@@ -1,0 +1,19 @@
+name = "cf-ai-chat"
+main = "src/worker.js"
+compatibility_date = "2025-11-08"
+
+# serve ./public as static files
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# KV
+[[kv_namespaces]]
+binding = "CHAT_HISTORY"
+id = "048511b7895b46519e11d4ef6b6526ab"
+preview_id = "a58751320063448b9ea60f1375e0db13"
+
+# Workers AI
+[ai]
+binding = "AI"
+remote = true
